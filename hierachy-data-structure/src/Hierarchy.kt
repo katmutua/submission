@@ -23,13 +23,11 @@ interface Hierarchy {
             postfix = "]"
         ) { i -> "${nodeId(i)}:${depth(i)}" }
     }
+
+    /**
+     * A node is present in the filtered hierarchy if its node ID passes
+     * the predicate and all of its ancestors pass it as well.
+     */
+    fun filter(nodeIdPredicate: (Int) -> Boolean): Hierarchy
 }
 
-/**
- * A node is present in the filtered hierarchy if its node ID passes the predicate and all of
- * its ancestors pass it as well.
- */
-fun Hierarchy.filter(nodeIdPredicate: (Int) -> Boolean): Hierarchy {
-    // todo implement
-    return ArrayBasedHierarchy(IntArray(0), IntArray(0))
-}
