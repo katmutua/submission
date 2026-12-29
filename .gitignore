@@ -1,0 +1,13 @@
+### Maven build output
+target/
+
+### Kotlin
+.kotlin/
+
+### IntelliJ Idea
+.idea/
+*.iml
+out/
+
+### MacOS
+.DS_Store
