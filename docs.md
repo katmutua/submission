@@ -8,22 +8,22 @@ The hierarchy data structure stores a forest or rather a collection of ordered t
 
 The position of a node in the array and its associated depth determine its parent.
 
-For instance the valid forest with one tree with four nodes
+For instance the valid forest with two trees each with unique nodes
 
 ```kotlin
  val hierarchy: Hierarchy = ArrayBasedHierarchy(
-    intArrayOf(1, 2, 3, 4),
-    intArrayOf(0, 1, 1, 2)
+    intArrayOf(1, 2, 3, 4, 67, 100, 5),
+    intArrayOf(0, 1, 1, 1,  2,  0,  1)
 )
 
 
 /* 
-Yields 
-    1       
-    |_2_3 
-        |  
-        4 
-    
+Yields two trees 
+        1                   100
+     /  \  \                /
+   2   3    4              5 
+            / 
+           67
  */
 ``` 
 
@@ -70,3 +70,8 @@ Example Usage:
 ```kotlin
     hierarchy.filter(nodeId -> nodeId % 2 == 0)
 ```
+
+
+Filter Implementation Approach 
+- Start from the root and evaluate the predicate.
+- Continue traversing the nodes in a preorder DFS traversal visiting each node only if the parent of that node matches the predicate 
