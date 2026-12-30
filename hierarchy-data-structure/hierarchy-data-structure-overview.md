@@ -68,10 +68,14 @@ ________________
 Example Usage:
 
 ```kotlin
-    hierarchy.filter(nodeId -> nodeId % 2 == 0)
+    hierarchy.filter { nodeId -> nodeId %2 == 0 }
 ```
 
 
 Filter Implementation Approach 
 - Start from the root and evaluate the predicate.
 - Continue traversing the nodes in a preorder DFS traversal visiting each node only if the parent of that node matches the predicate 
+
+
+Additional considerations to allow room for extension of the filter function
+- In order to allow for polymorphism or the hierarchy data structure an extra interface was added to allow the filter method to a accommodate any future additional Hierarchy types 

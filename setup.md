@@ -8,17 +8,18 @@
 
 ### File structure split
 
-This repository contains two submissions `code-review` and `hierachy-data-struture` as seen in
+This repository contains two submissions `code-review` and `hierarchy-data-structure    ` as seen in
 the tree structure below
 
 ```bash
 » tree -L 1 
                                                                                                                  
-  ├── code-review
-  ├── docs.md
-  ├── hierachy-data-structure
-  ├── setup.md
-  └── target
+.
+├── code-review
+├── docs.md
+├── hierarchy-data-structure
+├── setup.md
+└── target
 ```
 
 ##### Running the hierarchy data structure exercise
