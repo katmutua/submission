@@ -8,7 +8,7 @@
 
 ### File structure split
 
-This repository contains two submissions `code-review` and `hierarchy-data-structure    ` as seen in
+This repository contains two submissions `code-review` and `hierarchy-data-structure` as seen in
 the tree structure below
 
 ```bash
@@ -16,7 +16,6 @@ the tree structure below
                                                                                                                  
 .
 ├── code-review
-├── docs.md
 ├── hierarchy-data-structure
 ├── setup.md
 └── target
@@ -26,10 +25,10 @@ the tree structure below
 
 Note: Ensure you have JDK 17 or higher installed and Maven.
 
-1. From the repository root navigate to the `hierachy-data-struture` folder
+1. From the repository root navigate to the `hierarchy-data-structure` folder
 
 ```bash
-    cd hierachy-data-struture
+    cd hierarchy-data-structure
 ```
 
 2. Build the project and run all the tests
@@ -37,7 +36,7 @@ Note: Ensure you have JDK 17 or higher installed and Maven.
         mvn test 
     ```
 
-Maven will download all the dependencies, compiles the Kotlin code and runs both test classes using JUnit 5.
+Maven will download all the dependencies, compiles the Kotlin code and runs both tests using TestNG
 
 
    

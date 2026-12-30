@@ -61,7 +61,7 @@ __________
 
 | Methods |                                                Description                                                | Return Type | 
 |:--------|:---------------------------------------------------------------------------------------------------------:|:-----------:|
-| filter  | Returns a hierachy containing only nodes that pass the predicate provided all their ancestors pass it too |  Hierarchy  |
+| filter  | Returns a Hierarchy containing only nodes that pass the predicate provided all their ancestors pass it too |  Hierarchy  |
 
 ________________
 
@@ -79,3 +79,11 @@ Filter Implementation Approach
 
 Additional considerations to allow room for extension of the filter function
 - In order to allow for polymorphism or the hierarchy data structure an extra interface was added to allow the filter method to a accommodate any future additional Hierarchy types 
+- The following additional interface was added 
+```kotlin
+interface HierarchyFactory : Hierarchy {
+    fun createHierarchy(nodeIds: IntArray, depths: IntArray): Hierarchy
+}
+
+```
+- It allows room for other Hierarchy types to rebuild filter results or into their relevant types  
