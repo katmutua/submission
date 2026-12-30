@@ -1,5 +1,6 @@
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
 
 class FilterTest {
 
@@ -17,7 +18,6 @@ class FilterTest {
         )
         assertEquals(0, filteredActual.size)
         assertEquals(expectedFilteredHierarchy.formatString(), filteredActual.formatString())
-
     }
 
     @Test
@@ -35,6 +35,18 @@ class FilterTest {
         assertEquals(0, filteredActual.size)
         assertEquals(expectedFilteredHierarchy.formatString(), filteredActual.formatString())
     }
+
+    @Test
+    fun `filter propagates predicate computation errors`() {
+        val hierarchy: Hierarchy = ArrayBasedHierarchy(
+            intArrayOf(0, 2, 3, 4, 5),
+            intArrayOf(0, 1, 2, 2, 1 )
+        )
+        assertFailsWith <ArithmeticException >  {
+            hierarchy.filter { nodeId ->  10 / nodeId > 0 } //  throws ArithmeticException: / by zero.
+        }
+    }
+
 
     @Test
     fun `filter retains a node and excludes non-matching child nodes`() {
