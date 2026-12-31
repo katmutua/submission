@@ -3,7 +3,7 @@
 This repository contains a code review of `SimpleCache` and a hierarchy filter.
 The filter keeps a node only if it and all its ancestors match the given rule.
 
-## Table of contents
+## Getting started
 
 - [Setup and test instructions](setup.md)
 - [Code review](code-review)
