@@ -1,3 +1,5 @@
+[![CI with Maven](https://github.com/katmutua/submission/actions/workflows/blank.yml/badge.svg)](https://github.com/katmutua/submission/actions/workflows/blank.yml)
+
 ## Hierarchy Data Structure
 
 ___
