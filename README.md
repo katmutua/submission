@@ -1,5 +1,5 @@
 
-[![Pipeline Status](https://gitlab.com/katmutua/submissions/badges/main/pipeline.svg)](https://gitlab.com/katmutua/submissions/-/pipelines/latest)
+[![CI with Maven](https://github.com/katmutua/submission/actions/workflows/ci.yml/badge.svg)](https://github.com/katmutua/submission/actions/workflows/ci.yml)
 
 This repository contains a code review of `SimpleCache` and a hierarchy filter.
 The filter keeps a node only if it and all its ancestors match the given rule.
