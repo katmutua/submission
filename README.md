@@ -1,5 +1,4 @@
-
-[![CI with Maven](https://github.com/katmutua/submission/actions/workflows/ci.yml/badge.svg)](https://github.com/katmutua/submission/actions/workflows/ci.yml)
+[![CI with Maven](https://github.com/katmutua/submission/actions/workflows/blank.yml/badge.svg)](https://github.com/katmutua/submission/actions/workflows/blank.yml)
 
 This repository contains a code review of `SimpleCache` and a hierarchy filter.
 The filter keeps a node only if it and all its ancestors match the given rule.
